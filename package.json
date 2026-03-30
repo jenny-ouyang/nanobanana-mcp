@@ -1,0 +1,33 @@
+{
+  "name": "@jenny-ouyang/nanobanana-2-mcp",
+  "description": "Minimal MCP server for Nano Banana 2 (Gemini) — generate, edit, and compose images directly from Claude Code or Claude Desktop",
+  "keywords": ["mcp", "gemini", "nano-banana", "image-generation", "claude", "ai"],
+  "author": "Build to Launch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jenny-ouyang/nanobanana-mcp"
+  },
+  "version": "1.0.0",
+  "description": "Minimal NB2 MCP — generate and edit images via Gemini",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "nanobanana-mcp": "dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "node --loader ts-node/esm src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
