@@ -2,7 +2,9 @@ import { GoogleGenAI } from "@google/genai";
 import fs from "fs";
 import path from "path";
 
-const MODEL = "gemini-3.1-flash-image-preview";
+// gemini-3.1-flash-image-preview was shut down on 2026-06-25.
+// Replacement per https://ai.google.dev/gemini-api/docs/deprecations
+const MODEL = "gemini-nano-banana-3";
 
 function getClient(): GoogleGenAI {
   const key = process.env.GEMINI_API_KEY;
