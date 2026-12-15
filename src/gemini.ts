@@ -2,7 +2,9 @@ import { GoogleGenAI } from "@google/genai";
 import fs from "fs";
 import path from "path";
 
-const MODEL = "gemini-3.1-flash-image-preview";
+// Nano Banana 2 stable id. The "-preview" id was shut down on 2026-06-25.
+// Set NANOBANANA_MODEL to use another image model (for example gemini-3-pro-image).
+const MODEL = process.env.NANOBANANA_MODEL || "gemini-3.1-flash-image";
 
 function getClient(): GoogleGenAI {
   const key = process.env.GEMINI_API_KEY;
